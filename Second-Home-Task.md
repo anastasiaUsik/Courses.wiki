@@ -1,0 +1,1 @@
+[доступно по адресу, который Вы давали](https://docs.google.com/spreadsheets/d/1zB5TYF4tJfqULR6Pxy10vRerDqQIJ1F9JgHNBCo1HX4/edit#gid=329762968)
